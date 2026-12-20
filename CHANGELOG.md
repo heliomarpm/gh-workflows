@@ -29,5 +29,8 @@ O formato é baseado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.
 - **agents:** 📝 adicionar diretrizes, especificação e ADR de rollback ([25b1d0c](https://github.com/heliomarpm/gh-workflows/commit/25b1d0ca9de838f41f279872dd365cb03a4b883f))
 - **github:** 📝 atualizar e organizar templates de issues ([759a9a4](https://github.com/heliomarpm/gh-workflows/commit/759a9a473d60213b8329aa02b1f1a198d156165d))
 
+### 🔧 Miscellaneous
+- **deps-dev:** bump vite from 8.3.4 to 8.4.4 ([0dbcbc7](https://github.com/heliomarpm/gh-workflows/commit/0dbcbc7d1c9b971ef347d8c4fc7b3d6faae22dbf))
+
 ### 📦 Other Changes
 - **workflows:** ✨ code review actions changelog e release ([778393b](https://github.com/heliomarpm/gh-workflows/commit/778393b849200d29fe344f48d526c3c5013d231a))
